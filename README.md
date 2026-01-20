@@ -1,4 +1,4 @@
-# Hi 👋 I'm [Your Name]
+# Hi 👋 I'm [Sourav Sethi]
 
 ## 🚀 About Me
 I am a fresher Data Analyst passionate about solving real-world problems using data.
@@ -19,5 +19,5 @@ I am a fresher Data Analyst passionate about solving real-world problems using d
 - 🏦 Bank Customer Churn Analysis
 
 ## 📫 Connect with Me
-- LinkedIn: (link)
-- Email: yourmail@gmail.com
+- LinkedIn: (https://www.linkedin.com/in/sourav-sethi-1462bb315)
+- Email: Souravsethi2025@gmail.com
